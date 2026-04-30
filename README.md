@@ -36,6 +36,13 @@ Chaque étudiant peut :
 * Soumettre des **réclamations**
 
 ---
+## Fonctionnalité Email
+
+Le système envoie des emails automatiquement lors :
+
+* de l’acceptation d’une demande
+* du refus d’une demande
+
 
 ## Technologies utilisées
 
@@ -72,25 +79,26 @@ Le système utilise une authentification sécurisée basée sur **JWT**, permett
 ## ⚙️ Installation et lancement
 
 ### Configuration du Backend
-1. Vérifier le fichier application.properties
-2. Lancer le Backend (Spring Boot)
+* Vérifier le fichier application.properties
+* Lancer le Backend (Spring Boot)
 #### Méthode 1 : avec IntelliJ
-Ouvrir le dossier backend
-Lancer la classe principale (@SpringBootApplication)
-Cliquer sur Run
+* Ouvrir le dossier backend
+* Lancer la classe principale (@SpringBootApplication)
+* Cliquer sur Run
 #### Méthode 2 : avec terminal
-cd backend
-mvn spring-boot:run
+* cd backend
+* mvn spring-boot:run
 ### Lancer le Frontend
-cd frontend
-npm install
-npm start
+* cd frontend
+* npm install
+* npm start
+## Outils utilisés
+
+* **Visual Studio Code** → développement du frontend (React)
+* **IntelliJ IDEA** → développement du backend (Spring Boot)
+* **Postman** → test des API REST
+* **XAMPP** → gestion du serveur local
+* **phpMyAdmin** → administration de la base de données MySQL
 
 
-## Fonctionnalité Email
-
-Le système envoie des emails automatiquement lors :
-
-* de l’acceptation d’une demande
-* du refus d’une demande
 
